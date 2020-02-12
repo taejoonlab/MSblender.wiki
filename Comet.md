@@ -34,6 +34,8 @@ done
 $ comet -p
 ```
 
+* See http://comet-ms.sourceforge.net/parameters/parameters_201901/ more details about each parameter. 
+
 * Here's some differences I use in general. ('>' for original version, '<' for my revision)
 ```
 > search_enzyme_number = 1               # Trypsin
