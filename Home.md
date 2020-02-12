@@ -1,4 +1,7 @@
 Welcome to the MSblender wiki!
 
 # MS/MS Search
-* [[Comet_Crux]]
+* [[Comet]] - [[CruxPercolator]] - [[CruxSpectralCount]]
+* [[MSGFPlus]]
+
+# MSblender post-processing
