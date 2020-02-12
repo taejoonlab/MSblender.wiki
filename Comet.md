@@ -33,8 +33,9 @@ done
 ```bash
 $ comet -p
 ```
-* Here's some differences I use in general. ('>' for original version, '<' for my revision)
 
+* Here's some differences I use in general. ('>' for original version, '<' for my revision)
+```
 > search_enzyme_number = 1               # Trypsin
 < search_enzyme_number = 2               # Trypsin/P
 
@@ -43,3 +44,4 @@ $ comet -p
 
 > output_txtfile = 0                     # 0=no, 1=yes  write tab-delimited txt file
 < output_txtfile = 1                     # 0=no, 1=yes  write tab-delimited txt file
+```
