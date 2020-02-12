@@ -1,6 +1,6 @@
 * See http://comet-ms.sourceforge.net/ for more detail.
 
-# Run comet search.
+# Run comet for search
 
 See search/run-comet-search.sh
 
@@ -47,3 +47,5 @@ $ comet -p
 > output_txtfile = 0                     # 0=no, 1=yes  write tab-delimited txt file
 < output_txtfile = 1                     # 0=no, 1=yes  write tab-delimited txt file
 ```
+
+# Run [[CruxPercolator]] after finishing comet runs (pep.xml is working as an input of percolator).
