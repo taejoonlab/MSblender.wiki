@@ -3,7 +3,7 @@ Convert percolator output (from [[CruxPercolator]]) to quantification values, su
 * Manual http://crux.ms/commands/spectral-counts.html
 * Tutorial http://crux.ms/tutorials/spectralcounts.html
 * Script https://github.com/taejoonlab/MSblender/blob/master/search/run-percolator-spectral_counts.sh
-  * If you want to calulate SIN(ms2 intensity based quantification), you need '.ms2' files. Use [Proteowizard](http://proteowizard.sourceforge.net/) by running a command like 'msconvert --ms2 *.mzXML'. 
+ * If you want to calulate SIN(ms2 intensity based quantification), you need '.ms2' files. Use [Proteowizard](http://proteowizard.sourceforge.net/) by running a command like 'msconvert --ms2 *.mzXML'. 
 
 ```bash
 !/bin/bash
